@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenClaw multi-agent handoff result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "parent_task_id", "correlation_id", "requesting_agent", "assigned_agent", "status", "summary", "artifacts", "evidence", "tools_used", "tests", "changes_made", "residual_risks", "started_at", "finished_at"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "task_id": { "type": "string", "minLength": 1 },
+    "parent_task_id": { "type": "string", "minLength": 1 },
+    "correlation_id": { "type": "string", "minLength": 1 },
+    "requesting_agent": { "type": "string", "minLength": 1 },
+    "assigned_agent": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["SUCCESS", "FAILED", "ESCALATED"] },
+    "summary": { "type": "string", "minLength": 1 },
+    "artifacts": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "tools_used": { "type": "array", "items": { "type": "string" } },
+    "tests": { "type": "array", "items": { "type": "string" } },
+    "changes_made": { "type": "array", "items": { "type": "string" } },
+    "residual_risks": { "type": "array", "items": { "type": "string" } },
+    "error_details": { "type": ["string", "null"] },
+    "approval_id": { "type": ["string", "null"] },
+    "started_at": { "type": "string", "format": "date-time" },
+    "finished_at": { "type": "string", "format": "date-time" }
+  }
+}

@@ -3,7 +3,7 @@
 調査日: **2026-07-30**
 対象: OpenClaw 公式ドキュメントおよび公式 GitHub `openclaw/openclaw` の `main`。リポジトリは変更していません。
 
-参照した設計ガイドライン: [`ai-agent-guideline.md`](../ai-agent-guideline.md)
+参照した設計ガイドライン: [`ai-agent-guideline.md`](../../ai-agent-guideline.md)
 
 > **バージョン上の注意:** OpenClaw は更新頻度が高く、公式ドキュメントも `main` に追随しています。実装指示書では「検証対象 OpenClaw バージョン」を固定し、導入環境で `openclaw config schema` を取得して再検証する必要があります。
 > 公式リポジトリ: https://github.com/openclaw/openclaw

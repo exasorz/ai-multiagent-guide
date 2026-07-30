@@ -1,0 +1,25 @@
+# OpenClaw runtime state and secrets
+.openclaw-state/
+state/
+credentials/
+sessions/
+memory/
+sandboxes/
+
+# Secrets and environment values
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
+*.pfx
+
+# SQLite, logs, and rejected configuration
+*.sqlite
+*.sqlite-*
+*.log
+*.rejected.*
+
+# OpenClaw installation-managed configuration
+openclaw.json
